@@ -29,31 +29,31 @@ const SAMARA_WEEKDAYS = ['Dom', 'Seg', 'Terc', 'Quart', 'Quint', 'Sext', 'Sab'];
 const FALLBACK_SERVICES = [
   { id: 'srv-mao', title: 'Mão', category: 'tradicional', price: 30, durationMinutes: 60, durationLabel: '1 hora', icon: '💅' },
   { id: 'srv-pe', title: 'Pé', category: 'tradicional', price: 35, durationMinutes: 60, durationLabel: '1 hora', icon: '🦶' },
-  { id: 'srv-pe-mao', title: 'Pé e Mão', category: 'tradicional', price: 45, durationMinutes: 120, durationLabel: '2 horas', icon: '🌸' },
+  { id: 'srv-pe-mao', title: 'Pé e Mão', category: 'tradicional', price: 50, durationMinutes: 150, durationLabel: '2h30', icon: '🌸' },
   { id: 'srv-sobrancelhas', title: 'Sobrancelhas', category: 'sobrancelhas', price: 25, durationMinutes: 40, durationLabel: '40 minutos', icon: '👁️' },
   { id: 'srv-henna', title: 'Henna', category: 'sobrancelhas', price: 35, durationMinutes: 60, durationLabel: '1 hora', icon: '✨' },
   { id: 'srv-unha-gel', title: 'Unha de Gel', category: 'gel', price: 120, durationMinutes: 210, durationLabel: '3h30', icon: '💎' },
   { id: 'srv-banho-gel', title: 'Banho de Gel', category: 'gel', price: 90, durationMinutes: 150, durationLabel: '2h30', icon: '🛡️' },
   { id: 'srv-esmalte-gel', title: 'Esmaltação em Gel', category: 'gel', price: 60, durationMinutes: 120, durationLabel: '2 horas', icon: '💖' },
-  { id: 'srv-manutencao', title: 'Manutenção de Gel', category: 'gel', price: 90, durationMinutes: 180, durationLabel: '3 horas', icon: '🛠️' },
-  { id: 'srv-pe-mao-henna', title: 'Pé e Mão com Henna', category: 'combos', price: 80, durationMinutes: 180, durationLabel: '3 horas', icon: '🌟' },
-  { id: 'srv-pe-mao-sobrancelhas', title: 'Pé e Mão com Sobrancelhas', category: 'combos', price: 70, durationMinutes: 180, durationLabel: '3 horas', icon: '🌟' },
-  { id: 'srv-pe-henna', title: 'Pé com Henna', category: 'combos', price: 70, durationMinutes: 120, durationLabel: '2 horas', icon: '🌸' },
-  { id: 'srv-pe-sobrancelhas', title: 'Pé com Sobrancelhas', category: 'combos', price: 60, durationMinutes: 90, durationLabel: '1h30', icon: '🌸' },
-  { id: 'srv-mao-henna', title: 'Mão com Henna', category: 'combos', price: 65, durationMinutes: 100, durationLabel: '1h40', icon: '💅' },
+  { id: 'srv-manutencao', title: 'Manutenção de Gel', category: 'gel', price: 90, durationMinutes: 210, durationLabel: '3h30', icon: '🛠️' },
+  { id: 'srv-pe-mao-henna', title: 'Pé e Mão com Henna', category: 'combos', price: 85, durationMinutes: 210, durationLabel: '3h30', icon: '🌟' },
+  { id: 'srv-pe-mao-sobrancelhas', title: 'Pé e Mão com Sobrancelhas', category: 'combos', price: 75, durationMinutes: 180, durationLabel: '3 horas', icon: '🌟' },
+  { id: 'srv-pe-henna', title: 'Pé com Henna', category: 'combos', price: 70, durationMinutes: 130, durationLabel: '2h10', icon: '🌸' },
+  { id: 'srv-pe-sobrancelhas', title: 'Pé com Sobrancelhas', category: 'combos', price: 60, durationMinutes: 100, durationLabel: '1h40', icon: '🌸' },
+  { id: 'srv-mao-henna', title: 'Mão com Henna', category: 'combos', price: 65, durationMinutes: 120, durationLabel: '2 horas', icon: '💅' },
   { id: 'srv-mao-sobrancelhas', title: 'Mão com Sobrancelhas', category: 'combos', price: 55, durationMinutes: 90, durationLabel: '1h30', icon: '💅' },
-  { id: 'srv-unha-gel-pe', title: 'Unha de Gel e Pé', category: 'combos', price: 155, durationMinutes: 240, durationLabel: '4 horas', icon: '👑' },
+  { id: 'srv-unha-gel-pe', title: 'Unha de Gel e Pé', category: 'combos', price: 155, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
   { id: 'srv-unha-gel-sobrancelhas', title: 'Unha de Gel e Sobrancelhas', category: 'combos', price: 145, durationMinutes: 240, durationLabel: '4 horas', icon: '👑' },
-  { id: 'srv-unha-gel-henna', title: 'Unha de Gel e Henna', category: 'combos', price: 155, durationMinutes: 240, durationLabel: '4 horas', icon: '👑' },
+  { id: 'srv-unha-gel-henna', title: 'Unha de Gel e Henna', category: 'combos', price: 155, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
   { id: 'srv-banho-gel-pe', title: 'Banho de Gel e Pé', category: 'combos', price: 125, durationMinutes: 210, durationLabel: '3h30', icon: '💎' },
-  { id: 'srv-banho-gel-henna', title: 'Banho de Gel e Henna', category: 'combos', price: 125, durationMinutes: 210, durationLabel: '3h30', icon: '💎' },
-  { id: 'srv-banho-gel-sobrancelhas', title: 'Banho de Gel e Sobrancelhas', category: 'combos', price: 160, durationMinutes: 210, durationLabel: '3h30', icon: '💎' },
-  { id: 'srv-esmalte-gel-henna', title: 'Esmaltação em Gel e Henna', category: 'combos', price: 95, durationMinutes: 180, durationLabel: '3 horas', icon: '✨' },
+  { id: 'srv-banho-gel-henna', title: 'Banho de Gel e Henna', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '💎' },
+  { id: 'srv-banho-gel-sobrancelhas', title: 'Banho de Gel e Sobrancelhas', category: 'combos', price: 115, durationMinutes: 240, durationLabel: '4 horas', icon: '💎' },
+  { id: 'srv-esmalte-gel-henna', title: 'Esmaltação em Gel e Henna', category: 'combos', price: 95, durationMinutes: 210, durationLabel: '3h30', icon: '✨' },
   { id: 'srv-esmalte-gel-sobrancelhas', title: 'Esmaltação em Gel e Sobrancelhas', category: 'combos', price: 85, durationMinutes: 180, durationLabel: '3 horas', icon: '✨' },
-  { id: 'srv-manutencao-pe', title: 'Manutenção pé', category: 'combos', price: 125, durationMinutes: 210, durationLabel: '3h30', icon: '🛠️' },
-  { id: 'srv-manutencao-henna', title: 'Manutenção e Henna', category: 'combos', price: 125, durationMinutes: 240, durationLabel: '4 horas', icon: '👑' },
-  { id: 'srv-manutencao-pe-sobrancelhas', title: 'Manutenção Pé e Sobrancelhas', category: 'combos', price: 150, durationMinutes: 240, durationLabel: '4 horas', icon: '👑' },
-  { id: 'srv-manutencao-pe-henna', title: 'Manutenção Pé e Henna', category: 'combos', price: 160, durationMinutes: 240, durationLabel: '4 horas', icon: '👑' }
+  { id: 'srv-manutencao-pe', title: 'Manutenção pé', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '🛠️' },
+  { id: 'srv-manutencao-henna', title: 'Manutenção e Henna', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
+  { id: 'srv-manutencao-pe-sobrancelhas', title: 'Manutenção Pé e Sobrancelhas', category: 'combos', price: 150, durationMinutes: 300, durationLabel: '5 horas', icon: '👑' },
+  { id: 'srv-manutencao-pe-henna', title: 'Manutenção Pé e Henna', category: 'combos', price: 160, durationMinutes: 300, durationLabel: '5 horas', icon: '👑' }
 ];
 
 // Agendamentos Reais da Planilha da Samara (Abas NOVEMBRO 2026 e DEZEMBRO 2026) sincronizados via Google Sheets
@@ -376,21 +376,36 @@ function mapServiceToSpreadsheetArte(serviceTitle) {
 }
 
 function estimateDurationFromArte(arteTitle) {
-  const lower = String(arteTitle || '').toLowerCase();
+  const lower = String(arteTitle || '').trim().toLowerCase();
   if (!lower || lower.includes('academia') || lower.includes('cílios') || lower.includes('cilios') || lower.includes('compromisso')) {
     return 90;
   }
   const found = state.services.find(s =>
-    s.title.toLowerCase() === lower ||
-    mapServiceToSpreadsheetArte(s.title).toLowerCase() === lower
+    s.title.trim().toLowerCase() === lower ||
+    mapServiceToSpreadsheetArte(s.title).trim().toLowerCase() === lower
   );
   if (found) return Number(found.durationMinutes) || 90;
-  if (lower.includes('unha de gel') && lower.includes('pé')) return 240;
+  if (lower.includes('manutenção') && lower.includes('pé') && (lower.includes('henna') || lower.includes('sobrancelha'))) return 300;
+  if (lower.includes('manutenção') && (lower.includes('pé') || lower.includes('henna'))) return 270;
+  if (lower.includes('manutenção')) return 210;
+  if (lower.includes('unha de gel') && (lower.includes('pé') || lower.includes('henna'))) return 270;
+  if (lower.includes('unha de gel') && lower.includes('sobrancelha')) return 240;
   if (lower.includes('unha de gel')) return 210;
-  if (lower.includes('manutenção') && lower.includes('pé')) return 210;
-  if (lower.includes('manutenção')) return 180;
+  if (lower.includes('banho de gel') && lower.includes('henna')) return 270;
+  if (lower.includes('banho de gel') && lower.includes('sobrancelha')) return 240;
+  if (lower.includes('banho de gel') && lower.includes('pé')) return 210;
   if (lower.includes('banho de gel')) return 150;
-  if (lower.includes('pé e mão')) return 120;
+  if (lower.includes('esmaltação') && lower.includes('henna')) return 210;
+  if (lower.includes('esmaltação') && lower.includes('sobrancelha')) return 180;
+  if (lower.includes('esmaltação')) return 120;
+  if (lower.includes('pé') && lower.includes('mão') && lower.includes('henna')) return 210;
+  if (lower.includes('pé') && lower.includes('mão') && lower.includes('sobrancelha')) return 180;
+  if (lower.includes('pé') && lower.includes('mão')) return 150;
+  if (lower.includes('pé') && lower.includes('henna')) return 130;
+  if (lower.includes('pé') && lower.includes('sobrancelha')) return 100;
+  if (lower.includes('mão') && lower.includes('henna')) return 120;
+  if (lower.includes('mão') && lower.includes('sobrancelha')) return 90;
+  if (lower.includes('sobrancelha')) return 40;
   return 60;
 }
 
@@ -494,29 +509,61 @@ function mergeSheetBookingsIntoState(sheetBookings, replaceSheetEntries = false)
   localStorage.setItem(STORAGE_APPTS, JSON.stringify(state.appointments));
 }
 
-async function syncFromGoogleSheets() {
-  // 1. Limpar cache antigo e garantir os agendamentos reais de NOVEMBRO/DEZEMBRO 2026 da planilha da Samara
-  mergeSheetBookingsIntoState(INITIAL_SHEET_BOOKINGS_NOV_2026, true);
+let isSyncingSheets = false;
+let lastSheetsSyncAt = 0;
 
-  // 2. Buscar abas 2026/2027 em tempo real via Conector Google Apps Script
+async function syncFromGoogleSheets(forceRefresh = false) {
+  if (isSyncingSheets) return false;
+  if (!forceRefresh && lastSheetsSyncAt > 0 && (Date.now() - lastSheetsSyncAt) < 15000) {
+    return true;
+  }
+
+  isSyncingSheets = true;
+  if (state.selectedDate) {
+    renderTimeSlots();
+  }
+
+  // Buscar abas 2026/2027 em tempo real via Conector Google Apps Script
   const webhookUrl = state.studioConfig.sheetsWebhookUrl || DEFAULT_SHEETS_WEBHOOK_URL;
+  let synced = false;
   if (webhookUrl && webhookUrl.startsWith('https://script.google.com/')) {
-    try {
-      const resp = await fetch(webhookUrl, { method: 'GET', redirect: 'follow' });
-      if (resp.ok) {
-        const json = await resp.json();
-        if (json && json.ok && Array.isArray(json.bookings)) {
-          mergeSheetBookingsIntoState(json.bookings, true);
-          mergeSheetBookingsIntoState(INITIAL_SHEET_BOOKINGS_NOV_2026, false);
-          console.log(`✓ Planilha Google sincronizada (somente abas 2026/2027).`);
-          return true;
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        const sep = webhookUrl.includes('?') ? '&' : '?';
+        const resp = await fetch(`${webhookUrl}${sep}_t=${Date.now()}`, {
+          method: 'GET',
+          redirect: 'follow',
+          cache: 'no-store'
+        });
+        if (resp.ok) {
+          const json = await resp.json();
+          if (json && json.ok && Array.isArray(json.bookings)) {
+            mergeSheetBookingsIntoState(json.bookings, true);
+            lastSheetsSyncAt = Date.now();
+            synced = true;
+            console.log(`✓ Planilha Google sincronizada ao vivo (${json.bookings.length} registros).`);
+            break;
+          }
+        }
+      } catch (err) {
+        console.warn(`Aviso ao ler Planilha Google (tentativa ${attempt}/2):`, err);
+        if (attempt < 2) {
+          await new Promise(r => setTimeout(r, 800));
         }
       }
-    } catch (err) {
-      console.warn('Aviso ao ler do conector Apps Script:', err);
     }
   }
-  return false;
+
+  // Fallback de segurança apenas se a leitura ao vivo falhar nas 2 tentativas e não houver agendamentos da planilha
+  if (!synced && !state.appointments.some(a => a.source === 'google_sheets')) {
+    mergeSheetBookingsIntoState(INITIAL_SHEET_BOOKINGS_NOV_2026, false);
+  }
+
+  isSyncingSheets = false;
+  if (state.selectedDate) {
+    renderTimeSlots();
+  }
+  return synced;
 }
 
 async function syncAppointmentToGoogleSheets(appt, action = 'upsert') {
@@ -528,30 +575,40 @@ async function syncAppointmentToGoogleSheets(appt, action = 'upsert') {
     return false;
   }
 
-  try {
-    const payload = {
-      action: action,
-      date: appt.date,
-      time: appt.time,
-      clientName: appt.clientName,
-      clientPhone: appt.clientPhone,
-      arte: cols.arte,
-      price: cols.valor,
-      status: cols.status
-    };
+  const payload = {
+    action: action,
+    date: appt.date,
+    time: appt.time,
+    clientName: appt.clientName,
+    clientPhone: appt.clientPhone,
+    arte: cols.arte,
+    price: cols.valor,
+    status: cols.status
+  };
 
-    await fetch(webhookUrl, {
-      method: 'POST',
-      mode: 'no-cors',
-      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify(payload)
-    });
-    console.log('✓ Enviado automaticamente para a Planilha Google da Samara:', cols);
-    return true;
-  } catch (err) {
-    console.warn('Aviso ao enviar para a Planilha Google:', err);
-    return false;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 8000);
+      await fetch(webhookUrl, {
+        method: 'POST',
+        mode: 'no-cors',
+        keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload),
+        signal: controller.signal
+      });
+      clearTimeout(timeoutId);
+      console.log('✓ Enviado automaticamente para a Planilha Google da Samara:', cols);
+      return true;
+    } catch (err) {
+      console.warn(`Aviso ao enviar para a Planilha Google (tentativa ${attempt}/2):`, err);
+      if (attempt < 2) {
+        await new Promise(r => setTimeout(r, 700));
+      }
+    }
   }
+  return false;
 }
 
 // -------------------------------------------------------------
@@ -665,8 +722,8 @@ async function saveNewAppointment(appt) {
   state.appointments.unshift(appt);
   localStorage.setItem(STORAGE_APPTS, JSON.stringify(state.appointments));
 
-  // 2. Enviar imediatamente para a Planilha Google da Samara (Colunas A-G)
-  syncAppointmentToGoogleSheets(appt, 'upsert');
+  // 2. Gravar no Supabase (Appointments + Auto-cadastro em Clients) e enviar para a Planilha em paralelo aguardando conclusão
+  const sheetsPromise = syncAppointmentToGoogleSheets(appt, 'upsert');
 
   // 3. Gravar no Supabase (Appointments + Auto-cadastro em Clients)
   if (supabaseClient) {
@@ -707,6 +764,8 @@ async function saveNewAppointment(appt) {
       console.warn('Exceção ao persistir no Supabase:', err);
     }
   }
+
+  await sheetsPromise;
 }
 
 async function updateAppointmentStatusDB(id, newStatus) {
@@ -715,8 +774,8 @@ async function updateAppointmentStatusDB(id, newStatus) {
     apt.status = newStatus;
     localStorage.setItem(STORAGE_APPTS, JSON.stringify(state.appointments));
 
-    // Sincronizar o novo status (confirmado / cancelado) na Coluna G da Planilha da Samara
-    syncAppointmentToGoogleSheets(apt, 'status');
+    // Sincronizar o novo status (confirmado / rejeitado / cancelado) na Coluna G da Planilha da Samara aguardando entrega
+    const sheetsPromise = syncAppointmentToGoogleSheets(apt, 'status');
 
     if (supabaseClient) {
       await supabaseClient
@@ -724,6 +783,7 @@ async function updateAppointmentStatusDB(id, newStatus) {
         .update({ status: newStatus })
         .eq('id', id);
     }
+    await sheetsPromise;
     renderAdminAppointments();
     renderTimeSlots();
     showToast(`✓ Status atualizado para: ${newStatus}`);
@@ -1181,6 +1241,8 @@ function renderCalendar() {
         renderCalendar();
         renderTimeSlots();
         updateSummary();
+        // Re-sincroniza a planilha em segundo plano ao trocar de data (respeitando intervalo de 15s)
+        syncFromGoogleSheets(false);
       });
     }
 
@@ -1205,6 +1267,11 @@ function renderTimeSlots() {
   const [y, m, d] = state.selectedDate.split('-');
   const durationInfo = summary ? ` (Duração: ${summary.durationLabel})` : '';
   displayLabel.textContent = `Horários para ${d}/${m}/${y}${durationInfo}:`;
+
+  if (isSyncingSheets) {
+    slotsGrid.innerHTML = `<p style="grid-column: 1/-1; color: var(--primary-rose-light); font-size: 13px; text-align: center; padding: 18px 8px;">⏳ Verificando horários atualizados na agenda...</p>`;
+    return;
+  }
 
   const dayBookings = state.appointments.filter(a =>
     a.date === state.selectedDate &&

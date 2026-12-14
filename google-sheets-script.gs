@@ -58,6 +58,11 @@ function doGet(e) {
     const sheets = ss.getSheets();
     const allBookings = [];
 
+    // Ler apenas abas do mês atual em diante (10x mais rápido no celular e ignora abas antigas/sem ano)
+    const now = new Date();
+    const curYear = now.getFullYear();
+    const curMonth = now.getMonth(); // 0 = JANEIRO ... 11 = DEZEMBRO
+
     sheets.forEach(sheet => {
       const sheetName = sheet.getName().trim().toUpperCase();
       let foundMonthIdx = -1;
@@ -66,16 +71,23 @@ function doGet(e) {
       for (let m = 0; m < MESES_NOMES.length; m++) {
         const mName = MESES_NOMES[m];
         if (sheetName.indexOf(mName) !== -1 || sheetName.indexOf(mName.replace('Ç', 'C')) !== -1) {
-          foundMonthIdx = m;
           const yearMatch = sheetName.match(/20\d{2}/);
-          if (!yearMatch) break; // Ignorar abas antigas sem ano no nome (ex: "DEZEMBRO" de 2025)
-          foundYear = parseInt(yearMatch[0], 10);
-          if (foundYear < 2026) break;
+          if (!yearMatch) {
+            foundMonthIdx = -1;
+            break; // Ignorar abas antigas sem ano no nome (ex: "DEZEMBRO" de 2025)
+          }
+          const parsedYear = parseInt(yearMatch[0], 10);
+          if (parsedYear < curYear || (parsedYear === curYear && m < curMonth)) {
+            foundMonthIdx = -1;
+            break; // Ignorar meses já encerrados
+          }
+          foundMonthIdx = m;
+          foundYear = parsedYear;
           break;
         }
       }
 
-      if (foundMonthIdx === -1) return;
+      if (foundMonthIdx === -1 || !foundYear) return;
 
       const lastRow = sheet.getLastRow();
       if (lastRow < 2) return;
@@ -241,6 +253,8 @@ function doPost(e) {
     } else {
       sheet.appendRow(newRowData);
     }
+
+    SpreadsheetApp.flush();
 
     return ContentService
       .createTextOutput(JSON.stringify({ ok: true, inserted: true, sheet: sheet.getName() }))
