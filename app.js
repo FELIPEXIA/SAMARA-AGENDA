@@ -51,7 +51,7 @@ const FALLBACK_SERVICES = [
   { id: 'srv-banho-gel-henna', title: 'Banho de Gel + Henna', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '💎' },
   { id: 'srv-banho-gel-sobrancelhas', title: 'Banho de Gel + Sobrancelhas', category: 'combos', price: 115, durationMinutes: 240, durationLabel: '4 horas', icon: '💎' },
   { id: 'srv-banho-gel-pe-henna', title: 'Banho de Gel + Pé + Henna', category: 'combos', price: 160, durationMinutes: 270, durationLabel: '4h30', icon: '💎' },
-  { id: 'srv-banho-gel-pe-sobrancelhas', title: 'Banho de Gel + Pé + Sobrancelhas', category: 'combos', price: 150, durationMinutes: 240, durationLabel: '4 horas', icon: '💎' },
+  { id: 'srv-banho-gel-pe-sobrancelhas', title: 'Banho de Gel + Pé + Sobrancelhas', category: 'combos', price: 150, durationMinutes: 270, durationLabel: '4h30', icon: '💎' },
   { id: 'srv-esmalte-gel-pe', title: 'Esmaltação em Gel + Pé', category: 'combos', price: 95, durationMinutes: 210, durationLabel: '3h30', icon: '✨' },
   { id: 'srv-esmalte-gel-henna', title: 'Esmaltação em Gel + Henna', category: 'combos', price: 95, durationMinutes: 210, durationLabel: '3h30', icon: '✨' },
   { id: 'srv-esmalte-gel-sobrancelhas', title: 'Esmaltação em Gel + Sobrancelhas', category: 'combos', price: 85, durationMinutes: 180, durationLabel: '3 horas', icon: '✨' },

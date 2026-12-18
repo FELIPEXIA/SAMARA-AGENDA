@@ -1,16 +1,21 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Samara Designer | Nails & Sobrancelhas</title>
-  <meta name="description" content="Toque no link para escolher seu procedimento, dia e horário disponível na agenda online!">
+  <meta name="description"
+    content="Toque no link para escolher seu procedimento, dia e horário disponível na agenda online!">
 
   <!-- Open Graph / Pré-visualização Rica do Link no Status e Conversas do WhatsApp -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Samara Designer"><link rel="image_src" href="https://samara-agenda.vercel.app/capa-agenda.jpg"><meta itemprop="image" content="https://samara-agenda.vercel.app/capa-agenda.jpg">
+  <meta property="og:site_name" content="Samara Designer">
+  <link rel="image_src" href="https://samara-agenda.vercel.app/capa-agenda.jpg">
+  <meta itemprop="image" content="https://samara-agenda.vercel.app/capa-agenda.jpg">
   <meta property="og:title" content="Samara Designer • Agenda Online Aberta ✨">
-  <meta property="og:description" content="Toque aqui para escolher seu procedimento (Unha de Gel, Pé e Mão, Sobrancelhas) e marcar seu horário na hora!">
+  <meta property="og:description"
+    content="Toque aqui para escolher seu procedimento (Unha de Gel, Pé e Mão, Sobrancelhas) e marcar seu horário na hora!">
   <meta property="og:image" content="https://samara-agenda.vercel.app/capa-agenda.jpg">
   <meta property="og:image:secure_url" content="https://samara-agenda.vercel.app/capa-agenda.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -20,7 +25,7 @@
   <meta name="twitter:title" content="Samara Designer • Agenda Online Aberta ✨">
   <meta name="twitter:description" content="Toque aqui para escolher seu procedimento e marcar seu horário na hora!">
   <meta name="twitter:image" content="https://samara-agenda.vercel.app/capa-agenda.jpg">
-  
+
   <!-- PWA & Mobile Web App Tags -->
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/jpeg" href="samara-foto.jpg">
@@ -32,20 +37,24 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=14">
   <!-- Supabase CDN -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
+
 <body data-theme="velvet-plum">
   <div class="app-wrapper">
-    
+
     <!-- Top Header Unificado -->
     <header class="app-header" id="app-header">
       <div class="header-main-row">
         <div class="header-brand">
           <div class="brand-avatar" id="brand-avatar">
-            <img src="samara-foto.jpg" alt="Samara Designer" class="brand-avatar-img" onerror="this.style.display='none'; this.parentElement.textContent='SD';">
+            <img src="samara-foto.jpg" alt="Samara Designer" class="brand-avatar-img"
+              onerror="this.style.display='none'; this.parentElement.textContent='SD';">
           </div>
           <div class="brand-info">
             <span class="brand-tag">✨ Studio de Beleza</span>
@@ -74,7 +83,7 @@
 
     <!-- VISÃO 1: FLUXO DE AGENDAMENTO (CLIENTE) -->
     <main class="client-view active" id="client-view">
-      
+
       <!-- Passo 1: Procedimentos Reais da Samara -->
       <section class="section-card" id="services-section">
         <div class="section-heading">
@@ -87,7 +96,8 @@
 
         <!-- Barra de Busca Rápida Instantânea -->
         <div class="search-bar-container" id="search-bar-container">
-          <input type="text" id="service-search-input" class="search-input" placeholder="🔍 Buscar procedimento (ex: gel, pé, henna, banho, fibra...)" autocomplete="off">
+          <input type="text" id="service-search-input" class="search-input"
+            placeholder="🔍 Buscar procedimento (ex: gel, pé, henna, banho, fibra...)" autocomplete="off">
         </div>
 
         <!-- Filtros de Categorias Reais -->
@@ -141,7 +151,8 @@
         </div>
 
         <div class="step-lock-banner" id="step2-lock-banner">
-          <span>👆 Escolha pelo menos <strong>1 procedimento</strong> no Passo 1 para liberar o calendário e os horários.</span>
+          <span>👆 Escolha pelo menos <strong>1 procedimento</strong> no Passo 1 para liberar o calendário e os
+            horários.</span>
         </div>
 
         <div class="datetime-container" id="datetime-content">
@@ -182,7 +193,8 @@
         </div>
 
         <div class="step-lock-banner" id="step3-lock-banner">
-          <span>👆 Escolha um <strong>horário disponível</strong> no Passo 2 para preencher seus dados e confirmar.</span>
+          <span>👆 Escolha um <strong>horário disponível</strong> no Passo 2 para preencher seus dados e
+            confirmar.</span>
         </div>
 
         <div class="checkout-layout" id="checkout-content">
@@ -199,19 +211,21 @@
 
             <div class="input-group">
               <label for="client-phone">Seu WhatsApp com DDD *</label>
-              <input type="tel" id="client-phone" placeholder="(27) 99999-9999" maxlength="15" inputmode="numeric" required autocomplete="tel">
+              <input type="tel" id="client-phone" placeholder="(27) 99999-9999" maxlength="15" inputmode="numeric"
+                required autocomplete="tel">
             </div>
 
             <div class="input-group">
               <label for="client-notes">Observações especiais (opcional)</label>
-              <textarea id="client-notes" rows="2" placeholder="Ex: Já possuo unha de gel de outro studio, cutícula fina..."></textarea>
+              <textarea id="client-notes" rows="2"
+                placeholder="Ex: Já possuo unha de gel de outro studio, cutícula fina..."></textarea>
             </div>
           </form>
 
           <!-- Resumo em Tempo Real -->
           <div class="summary-card" id="booking-summary-card">
             <h3 class="summary-title">Resumo do Horário</h3>
-            
+
             <div class="summary-details">
               <div class="summary-row">
                 <span class="row-label">Procedimento:</span>
@@ -243,7 +257,8 @@
             <button class="confirm-btn" id="confirm-booking-btn" disabled>
               <span class="btn-text">Confirmar Agendamento</span>
             </button>
-            <p class="guarantee-text">✨ Reserva garantida sem pagamento prévio. Em caso de imprevisto, avise com antecedência.</p>
+            <p class="guarantee-text">✨ Reserva garantida sem pagamento prévio. Em caso de imprevisto, avise com
+              antecedência.</p>
           </div>
         </div>
       </section>
@@ -265,7 +280,7 @@
 
     <!-- VISÃO 2: PAINEL DE GESTÃO DA SAMARA (ADMIN) -->
     <aside class="admin-view" id="admin-view">
-      
+
       <div class="admin-topbar">
         <div class="admin-header-title">
           <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
@@ -317,10 +332,12 @@
           <div class="admin-table-header">
             <div>
               <h3 class="table-title">Solicitações do Site</h3>
-              <p class="section-desc">Gerencie os pedidos feitos pelo site (a agenda completa fica na Planilha Google)</p>
+              <p class="section-desc">Gerencie os pedidos feitos pelo site (a agenda completa fica na Planilha Google)
+              </p>
             </div>
             <div class="table-controls">
-              <button class="btn-primary-action" id="btn-open-manual-booking" title="Agendar manualmente para uma cliente">
+              <button class="btn-primary-action" id="btn-open-manual-booking"
+                title="Agendar manualmente para uma cliente">
                 <span>➕</span> Novo Agendamento
               </button>
               <select id="admin-status-filter" class="custom-select">
@@ -336,9 +353,12 @@
                 <option value="week">🗓️ Esta Semana</option>
                 <option value="month">📆 Mês Atual</option>
               </select>
-              <a href="https://docs.google.com/spreadsheets/d/1QojXTSpQl6D4jp3_CG6aDKYOb-vlukehjpfrN0kNgCY/edit?gid=653704266#gid=653704266" target="_blank" class="btn-refresh" style="text-decoration: none;" title="Abrir Planilha Google Oficial da Samara">📗 Abrir Planilha Google</a>
+              <a href="https://docs.google.com/spreadsheets/d/1QojXTSpQl6D4jp3_CG6aDKYOb-vlukehjpfrN0kNgCY/edit?gid=653704266#gid=653704266"
+                target="_blank" class="btn-refresh" style="text-decoration: none;"
+                title="Abrir Planilha Google Oficial da Samara">📗 Abrir Planilha Google</a>
               <button class="btn-refresh" id="btn-export-csv" title="Exportar para Excel / CSV">📊 Baixar CSV</button>
-              <button class="btn-refresh" id="btn-refresh-agenda" title="Recarregar e sincronizar dados com Supabase e Planilha">🔄 Sincronizar</button>
+              <button class="btn-refresh" id="btn-refresh-agenda"
+                title="Recarregar e sincronizar dados com Supabase e Planilha">🔄 Sincronizar</button>
             </div>
           </div>
 
@@ -367,7 +387,8 @@
       <section class="admin-tab-content" id="admin-content-blocks">
         <div class="admin-table-container">
           <h3 class="table-title">Adicionar Novo Bloqueio de Horário</h3>
-          <p class="section-desc" style="margin-bottom: 16px;">Trave datas inteiras ou intervalos (almoço, médico ou feriados) no calendário das clientes</p>
+          <p class="section-desc" style="margin-bottom: 16px;">Trave datas inteiras ou intervalos (almoço, médico ou
+            feriados) no calendário das clientes</p>
 
           <form class="block-form" id="add-block-form" onsubmit="event.preventDefault();">
             <div class="config-grid">
@@ -389,7 +410,8 @@
               </div>
             </div>
             <p class="pin-hint" style="margin-top: 10px;">* Deixe os horários em branco para bloquear o dia inteiro.</p>
-            <button class="confirm-btn" style="max-width: 220px; margin-top: 14px;" id="btn-save-block">Bloquear no Calendário</button>
+            <button class="confirm-btn" style="max-width: 220px; margin-top: 14px;" id="btn-save-block">Bloquear no
+              Calendário</button>
           </form>
 
           <div style="margin-top: 32px;">
@@ -410,7 +432,8 @@
               <p class="section-desc">Clientes cadastradas com histórico de visitas e contato direto</p>
             </div>
             <div class="table-controls">
-              <input type="text" id="client-search-input" class="custom-select" style="min-width: 230px;" placeholder="🔍 Buscar por nome ou telefone...">
+              <input type="text" id="client-search-input" class="custom-select" style="min-width: 230px;"
+                placeholder="🔍 Buscar por nome ou telefone...">
             </div>
           </div>
           <div class="clients-list" id="admin-clients-list">
@@ -423,7 +446,8 @@
       <section class="admin-tab-content" id="admin-content-config">
         <div class="admin-table-container">
           <h3 class="table-title">Configurações Gerais do Studio</h3>
-          <p class="section-desc" style="margin-bottom: 20px;">Edite as informações exibidas nos links e comprovantes</p>
+          <p class="section-desc" style="margin-bottom: 20px;">Edite as informações exibidas nos links e comprovantes
+          </p>
 
           <form class="config-form" id="studio-config-form" onsubmit="event.preventDefault();">
             <div class="config-grid">
@@ -437,7 +461,9 @@
               </div>
               <div class="input-group">
                 <label for="cfg-studio-address">Endereço do Studio</label>
-                <input type="text" id="cfg-studio-address" value="Rua Nossa Senhora das Graças, Santo Antônio, Cariacica" placeholder="Ex: Rua Nossa Senhora das Graças, Santo Antônio, Cariacica">
+                <input type="text" id="cfg-studio-address"
+                  value="Rua Nossa Senhora das Graças, Santo Antônio, Cariacica"
+                  placeholder="Ex: Rua Nossa Senhora das Graças, Santo Antônio, Cariacica">
               </div>
               <div class="input-group">
                 <label for="cfg-admin-pin">PIN de 4 Dígitos do Painel Admin</label>
@@ -457,20 +483,32 @@
             </div>
             <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
               <button class="confirm-btn" style="max-width: 220px;" id="btn-save-config">Salvar Configurações</button>
-              <button type="button" class="btn-refresh" id="btn-test-sheets-sync">🧪 Testar Sincronização com Planilha</button>
-              <button type="button" class="btn-refresh" id="btn-copy-apps-script">📋 Copiar Código para Google Planilhas</button>
+              <button type="button" class="btn-refresh" id="btn-test-sheets-sync">🧪 Testar Sincronização com
+                Planilha</button>
+              <button type="button" class="btn-refresh" id="btn-copy-apps-script">📋 Copiar Código para Google
+                Planilhas</button>
             </div>
           </form>
 
           <!-- Passo a Passo Rápido para Conectar a Planilha da Samara -->
-          <div style="margin-top: 28px; padding: 18px 20px; border-radius: 16px; background: rgba(244, 114, 182, 0.08); border: 1px solid rgba(244, 114, 182, 0.25);">
-            <h4 class="table-title" style="font-size: 1rem; margin-bottom: 8px;">📗 Como ativar a escrita automática na Planilha da Samara (1 minuto)</h4>
-            <ol style="font-size: 13px; color: var(--text-muted); padding-left: 18px; display: flex; flex-direction: column; gap: 6px;">
+          <div
+            style="margin-top: 28px; padding: 18px 20px; border-radius: 16px; background: rgba(244, 114, 182, 0.08); border: 1px solid rgba(244, 114, 182, 0.25);">
+            <h4 class="table-title" style="font-size: 1rem; margin-bottom: 8px;">📗 Como ativar a escrita automática na
+              Planilha da Samara (1 minuto)</h4>
+            <ol
+              style="font-size: 13px; color: var(--text-muted); padding-left: 18px; display: flex; flex-direction: column; gap: 6px;">
               <li>Clique no botão <strong>📋 Copiar Código para Google Planilhas</strong> acima.</li>
-              <li>Abra a <a href="https://docs.google.com/spreadsheets/d/1QojXTSpQl6D4jp3_CG6aDKYOb-vlukehjpfrN0kNgCY/edit?gid=653704266#gid=653704266" target="_blank" style="color: var(--primary-rose-light); font-weight: 700;">Planilha de Agendamento da Samara</a> e no menu do topo clique em <strong>Extensões → Apps Script</strong>.</li>
-              <li>Apague o texto que estiver lá, cole o código copiado e clique no ícone de <strong>Salvar (💾)</strong>.</li>
-              <li>No canto superior direito, clique em <strong>Implantar → Nova implantação</strong>, escolha o tipo <strong>App da Web</strong> e em <em>"Quem pode acessar"</em> selecione <strong>Qualquer pessoa</strong>.</li>
-              <li>Copie a <strong>URL do App da Web</strong> gerada, cole no campo acima e clique em <strong>Salvar Configurações</strong>!</li>
+              <li>Abra a <a
+                  href="https://docs.google.com/spreadsheets/d/1QojXTSpQl6D4jp3_CG6aDKYOb-vlukehjpfrN0kNgCY/edit?gid=653704266#gid=653704266"
+                  target="_blank" style="color: var(--primary-rose-light); font-weight: 700;">Planilha de Agendamento da
+                  Samara</a> e no menu do topo clique em <strong>Extensões → Apps Script</strong>.</li>
+              <li>Apague o texto que estiver lá, cole o código copiado e clique no ícone de <strong>Salvar
+                  (💾)</strong>.</li>
+              <li>No canto superior direito, clique em <strong>Implantar → Nova implantação</strong>, escolha o tipo
+                <strong>App da Web</strong> e em <em>"Quem pode acessar"</em> selecione <strong>Qualquer
+                  pessoa</strong>.</li>
+              <li>Copie a <strong>URL do App da Web</strong> gerada, cole no campo acima e clique em <strong>Salvar
+                  Configurações</strong>!</li>
             </ol>
           </div>
         </div>
@@ -517,7 +555,8 @@
       <div class="modal-box">
         <div class="modal-badge-success">✨</div>
         <h3 class="modal-title">Solicitação Enviada!</h3>
-        <p class="modal-desc">Seu pedido foi registrado. Para garantir sua vaga, envie a mensagem no WhatsApp para a Samara confirmar seu horário.</p>
+        <p class="modal-desc">Seu pedido foi registrado. Para garantir sua vaga, envie a mensagem no WhatsApp para a
+          Samara confirmar seu horário.</p>
 
         <div class="modal-ticket" id="modal-ticket-details">
           <!-- Detalhes do comprovante preenchidos via app.js -->
@@ -611,6 +650,7 @@
 
   </div>
 
-  <script src="app.js?v=16"></script>
+  <script src="app.js?v=17"></script>
 </body>
+
 </html>
