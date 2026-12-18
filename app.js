@@ -36,24 +36,31 @@ const FALLBACK_SERVICES = [
   { id: 'srv-banho-gel', title: 'Banho de Gel', category: 'gel', price: 90, durationMinutes: 150, durationLabel: '2h30', icon: '🛡️' },
   { id: 'srv-esmalte-gel', title: 'Esmaltação em Gel', category: 'gel', price: 60, durationMinutes: 120, durationLabel: '2 horas', icon: '💖' },
   { id: 'srv-manutencao', title: 'Manutenção de Gel', category: 'gel', price: 90, durationMinutes: 210, durationLabel: '3h30', icon: '🛠️' },
-  { id: 'srv-pe-mao-henna', title: 'Pé e Mão com Henna', category: 'combos', price: 85, durationMinutes: 210, durationLabel: '3h30', icon: '🌟' },
-  { id: 'srv-pe-mao-sobrancelhas', title: 'Pé e Mão com Sobrancelhas', category: 'combos', price: 75, durationMinutes: 180, durationLabel: '3 horas', icon: '🌟' },
-  { id: 'srv-pe-henna', title: 'Pé com Henna', category: 'combos', price: 70, durationMinutes: 130, durationLabel: '2h10', icon: '🌸' },
-  { id: 'srv-pe-sobrancelhas', title: 'Pé com Sobrancelhas', category: 'combos', price: 60, durationMinutes: 100, durationLabel: '1h40', icon: '🌸' },
-  { id: 'srv-mao-henna', title: 'Mão com Henna', category: 'combos', price: 65, durationMinutes: 120, durationLabel: '2 horas', icon: '💅' },
-  { id: 'srv-mao-sobrancelhas', title: 'Mão com Sobrancelhas', category: 'combos', price: 55, durationMinutes: 90, durationLabel: '1h30', icon: '💅' },
-  { id: 'srv-unha-gel-pe', title: 'Unha de Gel e Pé', category: 'combos', price: 155, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
-  { id: 'srv-unha-gel-sobrancelhas', title: 'Unha de Gel e Sobrancelhas', category: 'combos', price: 145, durationMinutes: 240, durationLabel: '4 horas', icon: '👑' },
-  { id: 'srv-unha-gel-henna', title: 'Unha de Gel e Henna', category: 'combos', price: 155, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
-  { id: 'srv-banho-gel-pe', title: 'Banho de Gel e Pé', category: 'combos', price: 125, durationMinutes: 210, durationLabel: '3h30', icon: '💎' },
-  { id: 'srv-banho-gel-henna', title: 'Banho de Gel e Henna', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '💎' },
-  { id: 'srv-banho-gel-sobrancelhas', title: 'Banho de Gel e Sobrancelhas', category: 'combos', price: 115, durationMinutes: 240, durationLabel: '4 horas', icon: '💎' },
-  { id: 'srv-esmalte-gel-henna', title: 'Esmaltação em Gel e Henna', category: 'combos', price: 95, durationMinutes: 210, durationLabel: '3h30', icon: '✨' },
-  { id: 'srv-esmalte-gel-sobrancelhas', title: 'Esmaltação em Gel e Sobrancelhas', category: 'combos', price: 85, durationMinutes: 180, durationLabel: '3 horas', icon: '✨' },
-  { id: 'srv-manutencao-pe', title: 'Manutenção pé', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '🛠️' },
-  { id: 'srv-manutencao-henna', title: 'Manutenção e Henna', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
-  { id: 'srv-manutencao-pe-sobrancelhas', title: 'Manutenção Pé e Sobrancelhas', category: 'combos', price: 150, durationMinutes: 300, durationLabel: '5 horas', icon: '👑' },
-  { id: 'srv-manutencao-pe-henna', title: 'Manutenção Pé e Henna', category: 'combos', price: 160, durationMinutes: 300, durationLabel: '5 horas', icon: '👑' }
+  { id: 'srv-pe-mao-henna', title: 'Pé e Mão + Henna', category: 'combos', price: 85, durationMinutes: 210, durationLabel: '3h30', icon: '🌟' },
+  { id: 'srv-pe-mao-sobrancelhas', title: 'Pé e Mão + Sobrancelhas', category: 'combos', price: 75, durationMinutes: 180, durationLabel: '3 horas', icon: '🌟' },
+  { id: 'srv-pe-henna', title: 'Pé + Henna', category: 'combos', price: 70, durationMinutes: 130, durationLabel: '2h10', icon: '🌸' },
+  { id: 'srv-pe-sobrancelhas', title: 'Pé + Sobrancelhas', category: 'combos', price: 60, durationMinutes: 100, durationLabel: '1h40', icon: '🌸' },
+  { id: 'srv-mao-henna', title: 'Mão + Henna', category: 'combos', price: 65, durationMinutes: 120, durationLabel: '2 horas', icon: '💅' },
+  { id: 'srv-mao-sobrancelhas', title: 'Mão + Sobrancelhas', category: 'combos', price: 55, durationMinutes: 90, durationLabel: '1h30', icon: '💅' },
+  { id: 'srv-unha-gel-pe', title: 'Unha de Gel + Pé', category: 'combos', price: 155, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
+  { id: 'srv-unha-gel-sobrancelhas', title: 'Unha de Gel + Sobrancelhas', category: 'combos', price: 145, durationMinutes: 240, durationLabel: '4 horas', icon: '👑' },
+  { id: 'srv-unha-gel-henna', title: 'Unha de Gel + Henna', category: 'combos', price: 155, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
+  { id: 'srv-unha-gel-pe-henna', title: 'Unha de Gel + Pé + Henna', category: 'combos', price: 190, durationMinutes: 330, durationLabel: '5h30', icon: '👑' },
+  { id: 'srv-unha-gel-pe-sobrancelhas', title: 'Unha de Gel + Pé + Sobrancelhas', category: 'combos', price: 180, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
+  { id: 'srv-banho-gel-pe', title: 'Banho de Gel + Pé', category: 'combos', price: 125, durationMinutes: 210, durationLabel: '3h30', icon: '💎' },
+  { id: 'srv-banho-gel-henna', title: 'Banho de Gel + Henna', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '💎' },
+  { id: 'srv-banho-gel-sobrancelhas', title: 'Banho de Gel + Sobrancelhas', category: 'combos', price: 115, durationMinutes: 240, durationLabel: '4 horas', icon: '💎' },
+  { id: 'srv-banho-gel-pe-henna', title: 'Banho de Gel + Pé + Henna', category: 'combos', price: 160, durationMinutes: 270, durationLabel: '4h30', icon: '💎' },
+  { id: 'srv-banho-gel-pe-sobrancelhas', title: 'Banho de Gel + Pé + Sobrancelhas', category: 'combos', price: 150, durationMinutes: 240, durationLabel: '4 horas', icon: '💎' },
+  { id: 'srv-esmalte-gel-pe', title: 'Esmaltação em Gel + Pé', category: 'combos', price: 95, durationMinutes: 210, durationLabel: '3h30', icon: '✨' },
+  { id: 'srv-esmalte-gel-henna', title: 'Esmaltação em Gel + Henna', category: 'combos', price: 95, durationMinutes: 210, durationLabel: '3h30', icon: '✨' },
+  { id: 'srv-esmalte-gel-sobrancelhas', title: 'Esmaltação em Gel + Sobrancelhas', category: 'combos', price: 85, durationMinutes: 180, durationLabel: '3 horas', icon: '✨' },
+  { id: 'srv-esmalte-gel-pe-henna', title: 'Esmaltação em Gel + Pé + Henna', category: 'combos', price: 130, durationMinutes: 270, durationLabel: '4h30', icon: '✨' },
+  { id: 'srv-esmalte-gel-pe-sobrancelhas', title: 'Esmaltação em Gel + Pé + Sobrancelhas', category: 'combos', price: 120, durationMinutes: 240, durationLabel: '4 horas', icon: '✨' },
+  { id: 'srv-manutencao-pe', title: 'Manutenção de Gel + Pé', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '🛠️' },
+  { id: 'srv-manutencao-henna', title: 'Manutenção de Gel + Henna', category: 'combos', price: 125, durationMinutes: 270, durationLabel: '4h30', icon: '👑' },
+  { id: 'srv-manutencao-pe-sobrancelhas', title: 'Manutenção de Gel + Pé + Sobrancelhas', category: 'combos', price: 150, durationMinutes: 300, durationLabel: '5 horas', icon: '👑' },
+  { id: 'srv-manutencao-pe-henna', title: 'Manutenção de Gel + Pé + Henna', category: 'combos', price: 160, durationMinutes: 300, durationLabel: '5 horas', icon: '👑' }
 ];
 
 // Agendamentos Reais da Planilha da Samara (Abas NOVEMBRO 2026 e DEZEMBRO 2026) sincronizados via Google Sheets
@@ -229,183 +236,119 @@ function saveStudioConfig() {
 // -------------------------------------------------------------
 // INTEGRAÇÃO COM A PLANILHA GOOGLE DA SAMARA (COLUNAS A até G)
 // -------------------------------------------------------------
-// Lista oficial exata da aba 'VALIDAÇÃO DE DADOS' (Coluna E2:E43) da Planilha da Samara
+// Lista oficial padronizada dos 34 serviços ativos (aba 'VALIDAÇÃO DE DADOS', Coluna E)
 const VALID_SHEET_ARTES = [
-  'Pé e Mão',
-  'Pé ',
   'Mão',
-  'Henna',
+  'Pé',
+  'Pé e Mão',
   'Sobrancelhas',
-  'Pé e Mão Henna',
-  'Pé e Mão Sobrancelhas',
-  'Pé Henna',
-  'Pé Sobrancelhas',
-  'Mão e Henna',
-  'Mão Sobrancelhas',
+  'Henna',
   'Unha de Gel',
   'Banho de Gel',
   'Esmaltação em Gel',
-  'Unha de Gel  Pé Henna',
-  'Unha de Gel Pé Sobrancelhas',
-  'Unha de Gel e Pé',
-  'Unha de Gel e Sobracelhas',
-  'Unha de Gel e Henna',
-  'Banho de Gel Pé e Henna',
-  'Banho de Gel Pé e Sobracelhas',
-  'Banho de Gel e Pé',
-  'Banho de Gel Henna',
-  'Banho de Gel Sobracelhas',
-  'Esmaltação em Gel Pé Henna',
-  'Esmaltação em Gel Pé Sobrancelhas',
-  'Esmaltação em Gel Pé',
-  'Esmaltação em Gel e Henna',
-  'Esmataltação em Gel Sobracelhas',
-  'Manutenção',
-  'Manutenção pé',
-  'Manutenção hena',
-  'Manutenção ',
-  'Pé gel',
-  'Pé gel henna',
-  'Pé gel sobrancelhas',
-  'Pé gel  unha de gel',
-  'Pé gel  e mão',
-  'Pé gel e mão manutenção',
-  'Manutenção e Henna',
-  'Manutenção Pé e Henna',
-  'Manutenção Pé e Sobrancelhas'
+  'Manutenção de Gel',
+  'Pé e Mão + Henna',
+  'Pé e Mão + Sobrancelhas',
+  'Pé + Henna',
+  'Pé + Sobrancelhas',
+  'Mão + Henna',
+  'Mão + Sobrancelhas',
+  'Unha de Gel + Pé',
+  'Unha de Gel + Sobrancelhas',
+  'Unha de Gel + Henna',
+  'Unha de Gel + Pé + Henna',
+  'Unha de Gel + Pé + Sobrancelhas',
+  'Banho de Gel + Pé',
+  'Banho de Gel + Henna',
+  'Banho de Gel + Sobrancelhas',
+  'Banho de Gel + Pé + Henna',
+  'Banho de Gel + Pé + Sobrancelhas',
+  'Esmaltação em Gel + Pé',
+  'Esmaltação em Gel + Henna',
+  'Esmaltação em Gel + Sobrancelhas',
+  'Esmaltação em Gel + Pé + Henna',
+  'Esmaltação em Gel + Pé + Sobrancelhas',
+  'Manutenção de Gel + Pé',
+  'Manutenção de Gel + Henna',
+  'Manutenção de Gel + Pé + Sobrancelhas',
+  'Manutenção de Gel + Pé + Henna'
 ];
 
 function mapServiceToSpreadsheetArte(serviceTitle) {
   const raw = String(serviceTitle || '').trim();
-  const map = {
-    'Pé': 'Pé ', // Na aba VALIDAÇÃO DE DADOS da planilha, E3 possui um espaço no final ("Pé ")
-    'Mão': 'Mão',
-    'Pé e Mão': 'Pé e Mão',
-    'Henna': 'Henna',
-    'Sobrancelhas': 'Sobrancelhas',
-    'Unha de Gel': 'Unha de Gel',
-    'Banho de Gel': 'Banho de Gel',
-    'Esmaltação em Gel': 'Esmaltação em Gel',
-    'Manutenção de Gel': 'Manutenção',
-    'Manutenção': 'Manutenção',
-    'Manutenção e Pé': 'Manutenção pé',
-    'Manutenção pé': 'Manutenção pé',
-    'Manutenção e Henna': 'Manutenção e Henna',
-    'Manutenção, Pé e Henna': 'Manutenção Pé e Henna',
-    'Manutenção Pé e Henna': 'Manutenção Pé e Henna',
-    'Manutenção, Pé e Sobrancelhas': 'Manutenção Pé e Sobrancelhas',
-    'Manutenção Pé e Sobrancelhas': 'Manutenção Pé e Sobrancelhas',
-    'Pé com Henna': 'Pé Henna',
-    'Pé e Henna': 'Pé Henna',
-    'Pé Henna': 'Pé Henna',
-    'Pé com Sobrancelhas': 'Pé Sobrancelhas',
-    'Pé e Sobrancelhas': 'Pé Sobrancelhas',
-    'Pé Sobrancelhas': 'Pé Sobrancelhas',
-    'Mão com Henna': 'Mão e Henna',
-    'Mão e Henna': 'Mão e Henna',
-    'Mão com Sobrancelhas': 'Mão Sobrancelhas',
-    'Mão e Sobrancelhas': 'Mão Sobrancelhas',
-    'Mão Sobrancelhas': 'Mão Sobrancelhas',
-    'Pé e Mão com Henna': 'Pé e Mão Henna',
-    'Pé e Mão e Henna': 'Pé e Mão Henna',
-    'Pé e Mão Henna': 'Pé e Mão Henna',
-    'Pé e Mão com Sobrancelhas': 'Pé e Mão Sobrancelhas',
-    'Pé e Mão e Sobrancelhas': 'Pé e Mão Sobrancelhas',
-    'Pé e Mão Sobrancelhas': 'Pé e Mão Sobrancelhas',
-    'Unha de Gel e Pé': 'Unha de Gel e Pé',
-    'Unha de Gel e Henna': 'Unha de Gel e Henna',
-    'Unha de Gel e Sobrancelhas': 'Unha de Gel e Sobracelhas',
-    'Unha de Gel, Pé e Henna': 'Unha de Gel  Pé Henna',
-    'Unha de Gel, Pé e Sobrancelhas': 'Unha de Gel Pé Sobrancelhas',
-    'Banho de Gel e Pé': 'Banho de Gel e Pé',
-    'Banho de Gel e Henna': 'Banho de Gel Henna',
-    'Banho de Gel e Sobrancelhas': 'Banho de Gel Sobracelhas',
-    'Banho de Gel, Pé e Henna': 'Banho de Gel Pé e Henna',
-    'Banho de Gel, Pé e Sobrancelhas': 'Banho de Gel Pé e Sobracelhas',
-    'Esmaltação em Gel e Pé': 'Esmaltação em Gel Pé',
-    'Esmaltação em Gel e Henna': 'Esmaltação em Gel e Henna',
-    'Esmaltação em Gel e Sobrancelhas': 'Esmataltação em Gel Sobracelhas',
-    'Esmaltação em Gel, Pé e Henna': 'Esmaltação em Gel Pé Henna',
-    'Esmaltação em Gel, Pé e Sobrancelhas': 'Esmaltação em Gel Pé Sobrancelhas'
-  };
+  const exactFound = VALID_SHEET_ARTES.find(v => v.toLowerCase() === raw.toLowerCase());
+  if (exactFound) return exactFound;
 
-  if (map[raw]) return map[raw];
-  if (VALID_SHEET_ARTES.includes(raw)) return raw;
+  // Normaliza nomes novos e antigos (inclusive erros de digitação legados da planilha)
+  const lower = raw
+    .toLowerCase()
+    .replace(/esmatalta[cç][aã]o/g, 'esmaltação')
+    .replace(/sobracelha/g, 'sobrancelha')
+    .replace(/\bhena\b/g, 'henna')
+    .replace(/\s+/g, ' ');
 
-  // Se for um combo personalizado selecionado na Ideia A, encontrar o item válido mais próximo na planilha
-  const foundTrimmed = VALID_SHEET_ARTES.find(v => v.trim().toLowerCase() === raw.toLowerCase());
-  if (foundTrimmed) return foundTrimmed;
+  const hasPe = /\bp[eé]\b/.test(lower);
+  const hasMao = /\bm[aã]o\b/.test(lower);
+  const hasHenna = lower.includes('henna');
+  const hasSobr = lower.includes('sobrancelha');
 
-  const lower = raw.toLowerCase();
-  if (lower.includes('manutenção') && lower.includes('pé') && lower.includes('henna')) return 'Manutenção Pé e Henna';
-  if (lower.includes('manutenção') && lower.includes('pé') && lower.includes('sobrancelha')) return 'Manutenção Pé e Sobrancelhas';
-  if (lower.includes('manutenção') && lower.includes('pé')) return 'Manutenção pé';
-  if (lower.includes('manutenção') && lower.includes('henna')) return 'Manutenção e Henna';
-  if (lower.includes('manutenção')) return 'Manutenção';
-  if (lower.includes('unha de gel') && lower.includes('pé') && lower.includes('henna')) return 'Unha de Gel  Pé Henna';
-  if (lower.includes('unha de gel') && lower.includes('pé') && lower.includes('sobrancelha')) return 'Unha de Gel Pé Sobrancelhas';
-  if (lower.includes('unha de gel') && lower.includes('pé')) return 'Unha de Gel e Pé';
-  if (lower.includes('unha de gel') && lower.includes('henna')) return 'Unha de Gel e Henna';
-  if (lower.includes('unha de gel') && lower.includes('sobrancelha')) return 'Unha de Gel e Sobracelhas';
+  if (lower.includes('manuten') && hasPe && hasHenna) return 'Manutenção de Gel + Pé + Henna';
+  if (lower.includes('manuten') && hasPe && hasSobr) return 'Manutenção de Gel + Pé + Sobrancelhas';
+  if (lower.includes('manuten') && hasPe) return 'Manutenção de Gel + Pé';
+  if (lower.includes('manuten') && hasHenna) return 'Manutenção de Gel + Henna';
+  if (lower.includes('manuten')) return 'Manutenção de Gel';
+
+  if (lower.includes('unha de gel') && hasPe && hasHenna) return 'Unha de Gel + Pé + Henna';
+  if (lower.includes('unha de gel') && hasPe && hasSobr) return 'Unha de Gel + Pé + Sobrancelhas';
+  if (lower.includes('unha de gel') && hasPe) return 'Unha de Gel + Pé';
+  if (lower.includes('unha de gel') && hasHenna) return 'Unha de Gel + Henna';
+  if (lower.includes('unha de gel') && hasSobr) return 'Unha de Gel + Sobrancelhas';
   if (lower.includes('unha de gel')) return 'Unha de Gel';
-  if (lower.includes('banho de gel') && lower.includes('pé') && lower.includes('henna')) return 'Banho de Gel Pé e Henna';
-  if (lower.includes('banho de gel') && lower.includes('pé') && lower.includes('sobrancelha')) return 'Banho de Gel Pé e Sobracelhas';
-  if (lower.includes('banho de gel') && lower.includes('pé')) return 'Banho de Gel e Pé';
-  if (lower.includes('banho de gel') && lower.includes('henna')) return 'Banho de Gel Henna';
-  if (lower.includes('banho de gel') && lower.includes('sobrancelha')) return 'Banho de Gel Sobracelhas';
-  if (lower.includes('banho de gel')) return 'Banho de Gel';
-  if (lower.includes('esmaltação') && lower.includes('pé') && lower.includes('henna')) return 'Esmaltação em Gel Pé Henna';
-  if (lower.includes('esmaltação') && lower.includes('pé') && lower.includes('sobrancelha')) return 'Esmaltação em Gel Pé Sobrancelhas';
-  if (lower.includes('esmaltação') && lower.includes('pé')) return 'Esmaltação em Gel Pé';
-  if (lower.includes('esmaltação') && lower.includes('henna')) return 'Esmaltação em Gel e Henna';
-  if (lower.includes('esmaltação') && lower.includes('sobrancelha')) return 'Esmataltação em Gel Sobracelhas';
-  if (lower.includes('esmaltação')) return 'Esmaltação em Gel';
-  if (lower.includes('pé') && lower.includes('mão') && lower.includes('henna')) return 'Pé e Mão Henna';
-  if (lower.includes('pé') && lower.includes('mão') && lower.includes('sobrancelha')) return 'Pé e Mão Sobrancelhas';
-  if (lower.includes('pé') && lower.includes('mão')) return 'Pé e Mão';
-  if (lower.includes('pé') && lower.includes('henna')) return 'Pé Henna';
-  if (lower.includes('pé') && lower.includes('sobrancelha')) return 'Pé Sobrancelhas';
-  if (lower.includes('mão') && lower.includes('henna')) return 'Mão e Henna';
-  if (lower.includes('mão') && lower.includes('sobrancelha')) return 'Mão Sobrancelhas';
-  if (lower.includes('pé')) return 'Pé ';
-  if (lower.includes('mão')) return 'Mão';
-  if (lower.includes('henna')) return 'Henna';
-  if (lower.includes('sobrancelha')) return 'Sobrancelhas';
 
-  return 'Manutenção';
+  if (lower.includes('banho de gel') && hasPe && hasHenna) return 'Banho de Gel + Pé + Henna';
+  if (lower.includes('banho de gel') && hasPe && hasSobr) return 'Banho de Gel + Pé + Sobrancelhas';
+  if (lower.includes('banho de gel') && hasPe) return 'Banho de Gel + Pé';
+  if (lower.includes('banho de gel') && hasHenna) return 'Banho de Gel + Henna';
+  if (lower.includes('banho de gel') && hasSobr) return 'Banho de Gel + Sobrancelhas';
+  if (lower.includes('banho de gel')) return 'Banho de Gel';
+
+  if (lower.includes('esmalta') && hasPe && hasHenna) return 'Esmaltação em Gel + Pé + Henna';
+  if (lower.includes('esmalta') && hasPe && hasSobr) return 'Esmaltação em Gel + Pé + Sobrancelhas';
+  if (lower.includes('esmalta') && hasPe) return 'Esmaltação em Gel + Pé';
+  if (lower.includes('esmalta') && hasHenna) return 'Esmaltação em Gel + Henna';
+  if (lower.includes('esmalta') && hasSobr) return 'Esmaltação em Gel + Sobrancelhas';
+  if (lower.includes('esmalta')) return 'Esmaltação em Gel';
+
+  if (hasPe && hasMao && hasHenna) return 'Pé e Mão + Henna';
+  if (hasPe && hasMao && hasSobr) return 'Pé e Mão + Sobrancelhas';
+  if (hasPe && hasMao) return 'Pé e Mão';
+  if (hasPe && hasHenna) return 'Pé + Henna';
+  if (hasPe && hasSobr) return 'Pé + Sobrancelhas';
+  if (hasMao && hasHenna) return 'Mão + Henna';
+  if (hasMao && hasSobr) return 'Mão + Sobrancelhas';
+  if (hasPe) return 'Pé';
+  if (hasMao) return 'Mão';
+  if (hasHenna) return 'Henna';
+  if (hasSobr) return 'Sobrancelhas';
+
+  return 'Manutenção de Gel';
 }
 
 function estimateDurationFromArte(arteTitle) {
-  const lower = String(arteTitle || '').trim().toLowerCase();
+  const raw = String(arteTitle || '').trim();
+  const lower = raw.toLowerCase();
   if (!lower || lower.includes('academia') || lower.includes('cílios') || lower.includes('cilios') || lower.includes('compromisso')) {
     return 90;
   }
-  const found = state.services.find(s =>
-    s.title.trim().toLowerCase() === lower ||
-    mapServiceToSpreadsheetArte(s.title).trim().toLowerCase() === lower
-  );
+
+  // Converte para o nome padronizado (aceita nomes antigos e erros de digitação da planilha)
+  const canonical = mapServiceToSpreadsheetArte(raw);
+  const found = (state.services || []).find(s =>
+    s.title.trim().toLowerCase() === canonical.toLowerCase() ||
+    mapServiceToSpreadsheetArte(s.title).toLowerCase() === canonical.toLowerCase()
+  ) || FALLBACK_SERVICES.find(s => s.title.toLowerCase() === canonical.toLowerCase());
+
   if (found) return Number(found.durationMinutes) || 90;
-  if (lower.includes('manutenção') && lower.includes('pé') && (lower.includes('henna') || lower.includes('sobrancelha'))) return 300;
-  if (lower.includes('manutenção') && (lower.includes('pé') || lower.includes('henna'))) return 270;
-  if (lower.includes('manutenção')) return 210;
-  if (lower.includes('unha de gel') && (lower.includes('pé') || lower.includes('henna'))) return 270;
-  if (lower.includes('unha de gel') && lower.includes('sobrancelha')) return 240;
-  if (lower.includes('unha de gel')) return 210;
-  if (lower.includes('banho de gel') && lower.includes('henna')) return 270;
-  if (lower.includes('banho de gel') && lower.includes('sobrancelha')) return 240;
-  if (lower.includes('banho de gel') && lower.includes('pé')) return 210;
-  if (lower.includes('banho de gel')) return 150;
-  if (lower.includes('esmaltação') && lower.includes('henna')) return 210;
-  if (lower.includes('esmaltação') && lower.includes('sobrancelha')) return 180;
-  if (lower.includes('esmaltação')) return 120;
-  if (lower.includes('pé') && lower.includes('mão') && lower.includes('henna')) return 210;
-  if (lower.includes('pé') && lower.includes('mão') && lower.includes('sobrancelha')) return 180;
-  if (lower.includes('pé') && lower.includes('mão')) return 150;
-  if (lower.includes('pé') && lower.includes('henna')) return 130;
-  if (lower.includes('pé') && lower.includes('sobrancelha')) return 100;
-  if (lower.includes('mão') && lower.includes('henna')) return 120;
-  if (lower.includes('mão') && lower.includes('sobrancelha')) return 90;
-  if (lower.includes('sobrancelha')) return 40;
   return 60;
 }
 
